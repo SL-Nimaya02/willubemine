@@ -1,0 +1,51 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pink-50: #fdf2f8;
+  --pink-100: #fce7f3;
+  --pink-200: #fbcfe8;
+  --pink-300: #f9a8d4;
+  --pink-400: #f472b6;
+  --pink-500: #ec4899;
+  --pink-600: #db2777;
+  --pink-700: #be185d;
+  --pink-900: #831843;
+  --rose-gold: #b76e79;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: var(--pink-50);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Floating Hearts Animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(0.5) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-100px) scale(1.2) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-float {
+  animation: floatUp linear infinite;
+}
